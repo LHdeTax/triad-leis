@@ -1,0 +1,37 @@
+---
+titulo: "Solução de Consulta Cosit nº 98477, de 13 de dezembro de 2021"
+orgao: "Coordenação-Geral de Tributação"
+tipo: "Solução de Consulta"
+numero: "98477"
+data: "2021-12-13"
+revogada: false
+vigente_fonte: true
+versao_texto: "publicação original — visão original da fonte (ementa; íntegra no PDF anexo)"
+publicacao: "Publicado(a) no DOU de 15/02/2022, seção 1, página 80"
+data_publicacao: "2022-02-15"
+fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/122955/visao/original"
+fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122955/visao/original"
+id_rfb: "122955"
+anexo_pdf: "SC Cosit nº 98.477-2021.pdf"
+sha256_texto: "17d3e5f8ce7804357ef686c24f4875cf1ce77449bd4e40991386b633273f38fe"
+baixado_em: "2026-12-11"
+complemento_triad: true
+---
+# Solução de Consulta Cosit nº 98477, de 13 de dezembro de 2021
+
+Assunto: Classificação de Mercadorias
+
+Código NCM: 8517.12.90
+
+Mercadoria: Aparelho portátil de radiotelefonia, com formato de telefone do tipo walkie talkie, utilizado para comunicação bidirecional de voz e outros dados, compatível com padrão digital aberto DMR, com modo de operação digital e analógico, modulação 4FSK e FM, operando na faixa de frequência UHF (400-470 MHz), comercialmente denominado "rádio comunicador".
+
+Dispositivos Legais: RGI 1 (texto da posic¿a¿o 85.17), RGI 6 (textos da subposição de 1º nível 8517.1 e da subposição de 2º nível 8517.12) e RGC 1 c/c RGI 3 c) (texto do item 8517.12.90) da NCM constante da TEC, aprovada pela Resolução Camex nº 125, de 15 de dezembro de 2016, e da Tipi, aprovada pelo Decreto nº 8.950, de 29 de dezembro de 2016; e subsídios extraídos das Nesh, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e atualizadas pela IN RFB nº 1.788, de 8 de fevereiro de 2018, e alterações posteriores.
+
+SC Cosit nº 98.475-2021
+
+DANIELLE CARVALHO DE LACERDA
+
+Presidente da 3ª Turma
+
+
+> Íntegra (relatório e fundamentos) no PDF oficial: SC Cosit nº 98.477-2021.pdf. Conferir no link de fonte antes de citar.

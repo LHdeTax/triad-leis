@@ -1,0 +1,33 @@
+---
+titulo: "Solução de Consulta Cosit nº 98265, de 14 de setembro de 2020"
+orgao: "Coordenação-Geral de Tributação"
+tipo: "Solução de Consulta"
+numero: "98265"
+data: "2020-09-14"
+revogada: false
+vigente_fonte: true
+versao_texto: "publicação original — visão original da fonte (ementa; íntegra no PDF anexo)"
+publicacao: "Publicado(a) no DOU de 18/09/2020, seção 1, página 28"
+data_publicacao: "2020-09-18"
+fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/112491/visao/original"
+fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/112491/visao/original"
+id_rfb: "112491"
+anexo_pdf: "SC Cosit nº 98.265-2020 .pdf"
+sha256_texto: "548987d92e0d3a702c60748ae68c8a520d2ac0ee39c9ea5529f2d2069ff19552"
+baixado_em: "2026-12-11"
+complemento_triad: true
+---
+# Solução de Consulta Cosit nº 98265, de 14 de setembro de 2020
+
+Assunto: Classificação de Mercadorias
+
+Mercadoria: Não configura sortido acondicionado para venda a retalho nos termos da RGI 3 b), conjunto de artigos variados, utilizado em aulas práticas no decorrer do curso de Biologia, apresentado em maleta de alumínio com alça, contendo os produtos descritos como: microscópio ótico sem acessórios, caixa de lâminas com 50 unidades, slip case com 100 unidades, tubo de ensaio de vidro 15 x 150 mm, suporte para tubos de ensaio, copo de Becker de 250 ml de vidro borosilicato, papel filtro com 50 unidades, pinça de madeira para tubo de ensaio, uma tesoura pequena e uma pinça em estojo, lupa, caixa com 3 unidades de conta gotas, placa de Petri 90 mm e caixa de lâminas permanentes com 50 unidades.
+
+Cada componente segue o seu próprio regime de classificação.
+
+Dispositivos Legais: RGI-1 e RGI-3 b) da NCM/SH, constante da TEC, aprovada pela Resolução Camex nº 125, de 2016, com alterações posteriores, e da Tipi, aprovada pelo Decreto nº 8.950, de 2016, com alterações posteriores. Subsídios extraídos das Nesh, aprovadas pelo Decreto nº 435, de 1992, e consolidadas pela IN RFB nº 1.788, de 2018.
+
+.
+
+
+> Íntegra (relatório e fundamentos) no PDF oficial: SC Cosit nº 98.265-2020 .pdf. Conferir no link de fonte antes de citar.

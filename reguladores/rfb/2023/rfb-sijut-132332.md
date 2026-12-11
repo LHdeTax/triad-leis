@@ -1,0 +1,43 @@
+---
+titulo: "Solução de Consulta Cosit nº 149, de 24 de julho de 2023"
+orgao: "Coordenação-Geral de Tributação"
+tipo: "Solução de Consulta"
+numero: "149"
+data: "2023-07-24"
+revogada: false
+vigente_fonte: true
+versao_texto: "publicação original — visão original da fonte (ementa; íntegra no PDF anexo)"
+publicacao: "Publicado(a) no DOU de 28/07/2023, seção 1, página 36"
+data_publicacao: "2023-07-28"
+fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/132332/visao/original"
+fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/132332/visao/original"
+id_rfb: "132332"
+anexo_pdf: "SC Cosit nº 149-2023.pdf"
+sha256_texto: "e8a708e3ed7aa86c5090df8e216f026e987d7e27f2c6c59ab2d6973cf0cca186"
+baixado_em: "2026-12-11"
+complemento_triad: true
+---
+# Solução de Consulta Cosit nº 149, de 24 de julho de 2023
+
+Assunto: Contribuições Sociais Previdenciárias
+
+INCIDÊNCIA TRIBUTÁRIA PREVIDENCIÁRIA ENTRE PRODUTOR RURAL E COOPERATIVA. EXPORTAÇÃO INDIRETA VIA TRADING COMPANY. OPERAÇÃO MERCANTIL REALIZADA PELA COOPERATIVA, POR ENVOLVER A COMPRA DOS PRODUTOS DO ASSOCIADO E A VENDA DESTES A TRADING. INAPLICABILIDADE, NA ESPÉCIE, DAS DECISÕES DO SUPREMO TRIBUNAL FEDERAL PROFERIDAS NA AÇÃO DIRETA DE INCONSTITUCIONALIDADE Nº 4.735/DF E NO RECURSO EXTRAORDINÁRIO Nº 759.244/SP, COM REPERCUSSÃO GERAL, CONCERNENTES À IMUNIDADE TRIBUTÁRIA NAS EXPORTAÇÕES INDIRETAS.
+
+O valor despendido por cooperativa, ainda que a título de adiantamento, destinado ao pagamento de produtos diretamente a produtor rural pessoa física associado, por ocasião da entrega destes em depósito, com vistas à sua ulterior exportação através de trading company, corresponde a uma operação mercantil, e não a ato cooperativo propriamente dito, pelo que fica a cooperativa obrigada a reter e recolher, por sub-rogação, a contribuição previdenciária devida pelo cooperado, incidente sobre a receita bruta proveniente da comercialização da sua produção.
+
+De modo que a imunidade prevista no art. 149, § 2º, inciso I, da Constituição Federal, alcança a contribuição previdenciária devida pelo produtor rural pessoa física, referida no art. 25, inciso I, da Lei nº 8.212, de 1991, apenas no caso de existência real e efetiva de ato cooperativo.
+
+As situações que envolvem tais operações comerciais realizadas entre cooperados e cooperativas não foram especificamente enfrentadas pelo Supremo Tribunal Federal nas decisões proferidas na Ação Direta de Inconstitucionalidade nº 4.735/DF e no Recurso Extraordinário nº 759.244/SP (este último concernente ao Tema 674 da repercussão geral, que tratou da contribuição previdenciária prevista no art. 22-A da Lei 8.212, de 1991, cujo sujeito passivo é a agroindústria), invocadas pela consulente, que versam sobre a imunidade tributária nas operações de exportação indireta.
+
+O alcance do conceito de ato cooperativo ainda está pendente de julgamento em sede do Recurso Extraordinário nº 672.215/CE (Tema 536).
+
+Dispositivos Legais: Constituição, art. 149, § 2º, inciso I; Lei nº 5.172, de 1966 (Código Tributário Nacional), art. 118; Lei nº 5.764, de 1971, art. 79; Lei nº 8.212, de 1991, arts. 12, inciso V, alínea "a" , 15, 22, incisos I e II, 22-A, 25, incisos I e II, e §§ 3º e 13 a 16, e 30, incisos III e IV; Instrução Normativa RFB nº 971, de 2009, arts. 175 e 184; Instrução Normativa RFB nº 1.975, de 2020; Instrução Normativa RFB nº 2.110, de 2022, arts. 148, 149, 150, 153 e 159; Parecer PGFN/CAT nº 1.724, de 2012; Nota Cosit nº 64, de 2008.
+
+SC Cosit nº 149-2023
+
+RODRIGO AUGUSTO VERLY DE OLIVEIRA
+
+Coordenador-Geral
+
+
+> Íntegra (relatório e fundamentos) no PDF oficial: SC Cosit nº 149-2023.pdf. Conferir no link de fonte antes de citar.

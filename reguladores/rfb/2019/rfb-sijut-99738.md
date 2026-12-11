@@ -1,0 +1,41 @@
+---
+titulo: "Solução de Consulta Cosit nº 105, de 25 de março de 2019"
+orgao: "Coordenação-Geral de Tributação"
+tipo: "Solução de Consulta"
+numero: "105"
+data: "2019-03-25"
+revogada: false
+vigente_fonte: true
+versao_texto: "publicação original — visão original da fonte (ementa; íntegra no PDF anexo)"
+publicacao: "Publicado(a) no DOU de 01/04/2019, seção 1, página 77"
+data_publicacao: "2019-04-01"
+fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/99738/visao/original"
+fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/99738/visao/original"
+id_rfb: "99738"
+anexo_pdf: "SC Cosit nº 105-2019.pdf"
+sha256_texto: "78dd939c82e03171baba161dc1b9625548eae14f03b05a562d7a2e89080aee3f"
+baixado_em: "2026-12-11"
+complemento_triad: true
+---
+# Solução de Consulta Cosit nº 105, de 25 de março de 2019
+
+Assunto: Imposto sobre a Renda de Pessoa Jurídica - IRPJ
+
+RESTITUIÇÃO. JUROS SELIC. INCIDÊNCIA.
+
+O montante dos juros Selic oriundos da restituição de tributos indevidamente recolhidos por sociedades cooperativas, mesmo quando o indébito se referir a valores provenientes de tributos sobre receitas derivadas de atos puramente cooperativos, deverá ser acrescido à base de cálculo do IRPJ, conforme preceitua o art. 215, § 3º, inciso I, alínea 'd', da Instrução Normativa RFB nº 1700, de 2017.
+
+Dispositivos Legais: Regulamento Anexo à Circular nº 3.868, de 2017, art. 1º, § 1º e 2º; Lei nº 9250, de 1995, art. 39, § 4º; Lei nº 5.172, de 1966 (CTN), art. 43; Decreto-lei nº 1598, de 1977, art. 17; Anexo do Decreto nº 9.580, de 2018, art. 194; Instrução Normativa RFB nº 1700, de 2017, arts . 24 e 215, caput e § 3º, inciso I, alínea 'd'.
+
+Assunto: Contribuição Social sobre o Lucro Líquido - CSLL
+
+RESTITUIÇÃO. JUROS SELIC. INCIDÊNCIA.
+
+O montante dos juros Selic oriundos da restituição de tributos indevidamente recolhidos por sociedades cooperativas, mesmo quando o indébito se referir a valores provenientes de tributos sobre receitas derivadas de atos puramente cooperativos, deverá ser acrescido à base de cálculo da CSLL, conforme preceitua o art. 215, § 3º, inciso I, alínea 'd', da Instrução Normativa RFB nº 1700, de 2017.
+
+Dispositivos Legais: Regulamento Anexo à Circular nº 3.868, de 2017, art. 1º, § 1º e 2º; Lei nº 9250, de 1995, art. 39, § 4º; Lei nº 5.172, de 1966 (CTN), art. 43; Decreto-lei nº 1598, de 1977, art. 17; Instrução Normativa RFB nº 1700, de 2017, arts. 24 e 215, §§ 1º e 3º, inciso I, alínea 'd'.
+
+.
+
+
+> Íntegra (relatório e fundamentos) no PDF oficial: SC Cosit nº 105-2019.pdf. Conferir no link de fonte antes de citar.

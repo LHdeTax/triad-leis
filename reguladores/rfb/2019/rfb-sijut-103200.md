@@ -1,0 +1,33 @@
+---
+titulo: "Solução de Consulta Cosit nº 98333, de 20 de agosto de 2019"
+orgao: "Coordenação-Geral de Tributação"
+tipo: "Solução de Consulta"
+numero: "98333"
+data: "2019-08-20"
+revogada: false
+vigente_fonte: true
+versao_texto: "publicação original — visão original da fonte (ementa; íntegra no PDF anexo)"
+publicacao: "Publicado(a) no DOU de 28/08/2019, seção 1, página 309"
+data_publicacao: "2019-08-28"
+fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/103200/visao/original"
+fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/103200/visao/original"
+id_rfb: "103200"
+anexo_pdf: "SC Cosit nº 98.333-2019  .pdf"
+sha256_texto: "882e010370311ce0e121108e93035b512471912477d265a71486954d439d394a"
+baixado_em: "2026-12-11"
+complemento_triad: true
+---
+# Solução de Consulta Cosit nº 98333, de 20 de agosto de 2019
+
+Assunto: Classificação de Mercadorias
+
+Código NCM: 4602.19.00
+
+Mercadoria: Bolsa feminina com alça, estilo cesto, fabricada com matéria vegetal para entrançar (palha de milho - 95%), decorada com pingente em resina e pompons de palha, própria para uso em praia.
+
+Dispositivos Legais: RGI 1 (Nota 3.-A) b) do Capítulo 42 e Nota 1 do Capítulo 46) e RGI 6 da NCM constante da TEC, aprovada pela Res. Camex nº 125, de 2016, e da Tipi, aprovada pelo Dec. nº 8.950, de 2016, e alterações posteriores. Subsídios extraídos das Nesh, aprovadas pelo Decreto nº 435, de 1992, e consolidadas pela IN RFB nº 1.788, de 2018.
+
+.
+
+
+> Íntegra (relatório e fundamentos) no PDF oficial: SC Cosit nº 98.333-2019  .pdf. Conferir no link de fonte antes de citar.
