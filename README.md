@@ -6,7 +6,7 @@ Recorte tributário do repositório público [ctresb/leis](https://github.com/ct
 
 | Pasta | O que tem |
 |---|---|
-| `federal/leis-complementares/` | Todas as LCs federais (inclui LC 123, 214, 224, 227) |
+| `federal/leis-complementares/` | Todas as LCs federais (inclui LC 123, 224, 227). LC 214/2025: `2025/lcp-214-2025-01-16-compilado.md` (texto compilado do Planalto, com LC 227/2026) e `-vetos.md` (republicação das partes vetadas) |
 | `federal/leis-ordinarias/` | Leis-chave: CTN (5.172), 6.404, 7.713, 8.212, 8.383, 8.981, 9.249, 9.430, 9.718, 9.779, 10.406, 10.637, 10.833, 10.865, 11.033, 11.196, 11.457, 11.941, 12.973, 13.670, 13.988, 14.596, 14.789, 15.270 |
 | `reguladores/rfb/<ano>/` | 2013–2026: Soluções de Consulta (Cosit e Disit), Soluções de Divergência, SCI, INs, ADIs e Pareceres Normativos |
 | `reguladores/rfb/solucoes-de-consulta/` | SCs captadas do DOU pelo projeto original |
